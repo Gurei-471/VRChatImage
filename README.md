@@ -1,0 +1,2 @@
+# VRChatImage
+VRChatで表示したいイメージを保管するところ
